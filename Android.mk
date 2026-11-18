@@ -22,13 +22,13 @@ LOCAL_SRC_FILES := \
     src/utils/SharedMemoryWrapper.cpp
 
 LOCAL_SHARED_LIBRARIES := \
+    $(LATEST_ANDROID_MEDIA_AUDIO_COMMON_TYPES) \
+    $(LATEST_ANDROID_HARDWARE_SOUNDTRIGGER) \
     libbase \
     liblog \
     libutils \
     libcutils \
     libbinder_ndk \
-    android.hardware.soundtrigger3-V1-ndk \
-    android.media.audio.common.types-V2-ndk \
     libar-pal
 
 include $(BUILD_SHARED_LIBRARY)
